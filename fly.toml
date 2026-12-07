@@ -1,14 +1,10 @@
 app = "remix-discord-bot"
-primary_region = "dfw"
+primary_region = "iad"
 kill_signal = "SIGINT"
 kill_timeout = 10
 
 [env]
 PORT = "8080"
-
-[mounts]
-source = "data"
-destination = "/data"
 
 [[services]]
 internal_port = 8080
