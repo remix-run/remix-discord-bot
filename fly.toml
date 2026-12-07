@@ -1,5 +1,5 @@
 app = "remix-discord-bot"
-primary_region = "dfw"
+primary_region = "iad"
 kill_signal = "SIGINT"
 kill_timeout = 10
 
